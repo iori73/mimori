@@ -1,0 +1,2 @@
+# Text-to-Speech conversion for multi-speaker transcripts
+edge-tts>=6.1.0
